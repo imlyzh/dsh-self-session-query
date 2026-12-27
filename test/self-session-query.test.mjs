@@ -627,7 +627,7 @@ async function mountClient() {
       return promise
     },
   }, { filename: 'client.js' })
-  assert.equal(module.id, '@local/self-session-query')
+  assert.equal(module.id, '@imlyzh/dsh-self-session-query')
   const client = module.factory(id => {
     assert.equal(id, 'react')
     return React
@@ -728,7 +728,7 @@ test('Client resets discard stale responses and disposal removes styles, listene
 
 test('manifest ships Host and web Client entries, patch, locale resources, guides and icon', async () => {
   const pkg = JSON.parse(await asset('package.json'))
-  assert.equal(pkg.name, '@local/self-session-query')
+  assert.equal(pkg.name, '@imlyzh/dsh-self-session-query')
   assert.equal(pkg.type, 'module')
   assert.equal(pkg.engines.dsh, '^0.4.0-rc.1')
   assert.equal(pkg.exports['.'], './index.js')
@@ -751,7 +751,7 @@ test('manifest ships Host and web Client entries, patch, locale resources, guide
 test('Cordis patch inserts the plugin with working default config', async () => {
   const patch = parse(await asset('cordis.patch.yml'))
   assert.deepEqual(patch, [{ insert: [{
-    id: 'self-session-query', name: '@local/self-session-query',
+    id: 'self-session-query', name: '@imlyzh/dsh-self-session-query',
     config: { defaultEnabled: false, maxSearchResults: 50, searchTimeoutMs: 30_000 },
   }] }])
   assert.equal(fixture({ config: patch[0].insert[0].config }).tools[SEARCH].timeoutMs, 30_000)

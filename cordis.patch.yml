@@ -1,6 +1,6 @@
 - insert:
     - id: self-session-query
-      name: '@local/self-session-query'
+      name: '@imlyzh/dsh-self-session-query'
       config:
         defaultEnabled: false
         maxSearchResults: 50

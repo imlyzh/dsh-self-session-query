@@ -1,9 +1,30 @@
 {
-  "name": "@local/self-session-query",
+  "name": "@imlyzh/dsh-self-session-query",
   "version": "0.1.0",
-  "private": true,
+  "description": "DeepSeek Harness plugin for strictly single-session history search, event read, compaction trace, and a direct model-menu toggle.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "session-query",
+    "compaction",
+    "context-recall"
+  ],
+  "author": "imlyzh",
+  "license": "MIT",
+  "private": false,
   "type": "module",
-  "description": "Read-only search, event read, and replacement trace strictly scoped to the current session.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imlyzh/dsh-self-session-query.git"
+  },
+  "homepage": "https://github.com/imlyzh/dsh-self-session-query#readme",
+  "bugs": {
+    "url": "https://github.com/imlyzh/dsh-self-session-query/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "dsh": "^0.4.0-rc.1"
   },
@@ -22,7 +43,9 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
