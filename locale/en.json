@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Current session query",
+    "description": "In the model menu, click “Current session query” beside Agent Teams (“Agent teamwork”) to turn it on or off for this session. It starts off (defaultEnabled: false), so the three tool definitions cost no tokens until enabled. Ask the agent to search earlier messages, read events or trace what a summary replaced. Access is read-only and limited to this session. Full-text search requires ctx.sessionSearch.",
+    "detail": "docs/DETAIL.md"
+  }
+}

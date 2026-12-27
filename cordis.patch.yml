@@ -1,0 +1,7 @@
+- insert:
+    - id: self-session-query
+      name: '@local/self-session-query'
+      config:
+        defaultEnabled: false
+        maxSearchResults: 50
+        searchTimeoutMs: 30000
